@@ -31,13 +31,13 @@ A curated list of awesome things to use when coding for the Swedish market.
 ## People
 
 * Validate Swedish Personal Identity Number (personnummer / SSN)
-  * [JavaScript](https://github.com/personnummer/js) ⭐ 58 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-28
+  * [JavaScript](https://github.com/personnummer/js) ⭐ 58 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30
   * [.NET (C# / F#)](https://github.com/ActiveLogin/ActiveLogin.Identity) ⭐ 58 | 🐛 18 | 🌐 F# | 📅 2026-04-10 (Also parses and normalizes the Personal Identity Number)
   * [PHP](https://github.com/personnummer/php) ⭐ 33 | 🐛 0 | 🌐 PHP | 📅 2026-11-12
   * [Ruby](https://github.com/c7/personnummer) ⚠️ Archived (well tested)
   * [PHP](https://github.com/byrokrat/id) ⭐ 15 | 🐛 1 | 🌐 PHP | 📅 2021-01-03
   * [Python](https://github.com/personnummer/python) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2026-11-28
-  * [Java](https://github.com/personnummer/java) ⭐ 11 | 🐛 0 | 🌐 Java | 📅 2026-11-28
+  * [Java](https://github.com/personnummer/java) ⭐ 11 | 🐛 0 | 🌐 Java | 📅 2026-12-01
   * [Ruby](https://github.com/personnummer/ruby) ⭐ 6 | 🐛 0 | 🌐 Ruby | 📅 2026-11-29
   * [Swift](https://github.com/personnummer/swift) ⭐ 4 | 🐛 1 | 🌐 Swift | 📅 2026-11-13
   * [JavaScript](https://github.com/arokor/pernr) ⭐ 3 | 🐛 1 | 🌐 JavaScript | 📅 2018-04-07
@@ -83,7 +83,7 @@ A curated list of awesome things to use when coding for the Swedish market.
 
 * Authentication using BankID
   * [.NET (C# / F#)](https://github.com/ActiveLogin/ActiveLogin.Authentication) ⭐ 240 | 🐛 21 | 🌐 C# | 📅 2026-10-19 (With authentication handler for ASP.NET)
-  * [JavaScript](https://github.com/anyfin/bankid) ⭐ 72 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-26 by [Anyfin](https://anyfin.com/)
+  * [JavaScript](https://github.com/anyfin/bankid) ⭐ 72 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 by [Anyfin](https://anyfin.com/)
   * [Android](https://github.com/spacecowboy/bankid-android-sample) ⭐ 5 | 🐛 0 | 🌐 Kotlin | 📅 2019-01-30 (Sample implementation)
 * Authentication using GrandID (Svensk E-Identitet)
   * [.NET (C# / F#)](https://github.com/ActiveLogin/ActiveLogin.Authentication) ⭐ 240 | 🐛 21 | 🌐 C# | 📅 2026-10-19 (With authentication handler for ASP.NET)
@@ -198,7 +198,7 @@ Contributions, feedback and suggestions are very welcome.
 
 **Before you start, make sure**
 
-1. That it's directly related to building applications for the Swedish market (there are plenty of other awesome lists for other types of tools, [here](https://github.com/sindresorhus/awesome) ⭐ 544,936 | 🐛 103 | 📅 2026-09-02)
+1. That it's directly related to building applications for the Swedish market (there are plenty of other awesome lists for other types of tools, [here](https://github.com/sindresorhus/awesome) ⭐ 545,582 | 🐛 102 | 📅 2026-09-02)
 2. The library is not already added to this list
 3. The library is somewhat stable
 
@@ -222,4 +222,4 @@ then
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
