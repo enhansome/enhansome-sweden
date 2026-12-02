@@ -801,8 +801,8 @@
                 "id": 76806776,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T20:19:18Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-01T16:18:29Z",
+                "open_issues": 1,
                 "owner": "anyfin",
                 "repo": "bankid",
                 "stars": 72,
@@ -2015,7 +2015,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:39:55.609Z",
+    "last_updated": "2026-12-02T12:26:09.806Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things to use when coding for the Swedish market.",
